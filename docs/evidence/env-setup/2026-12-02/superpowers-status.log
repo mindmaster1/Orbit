@@ -1,0 +1,53 @@
+# command: bash -lc 
+  claude plugin list
+  echo "--- details ---"
+  claude plugin details superpowers@claude-plugins-official 2>&1 | head -60
+
+# cwd: /Users/whoami/Desktop/orbit
+# started_utc: 2026-12-02T07:20:43Z
+
+Installed plugins:
+
+  ❯ superpowers@claude-plugins-official
+    Version: 7.0.2
+    Scope: project
+    Status: ✔ enabled
+
+--- details ---
+superpowers 7.0.2
+  Description: Superpowers teaches Claude brainstorming, subagent driven development with built in code review, systematic debugging, and red/green TDD. Additionally, it teaches Claude how to author and test new skills.
+  Source: superpowers@claude-plugins-official
+
+Component inventory
+  Skills (15)  brainstorming, diagnosing-superpowers, dispatching-parallel-agents, executing-plans, finishing-a-development-branch, receiving-code-review, requesting-code-review, subagent-driven-development, systematic-debugging, test-driven-development, using-git-worktrees, using-superpowers, verification-before-completion, writing-plans, writing-skills
+  Agents (0)
+  Hooks (1)  SessionStart  (harness-only — no model context cost)
+  MCP servers (0)
+  LSP servers (0)
+
+Projected token cost
+  Always-on:   ~568 tok   added to every session
+
+Per-component (rounded)
+  component                       always-on  on-invoke
+  using-git-worktrees                   ~50      ~1.6k
+  test-driven-development               ~20      ~2.2k
+  systematic-debugging                  ~30      ~2.2k
+  using-superpowers                     ~40       ~710
+  dispatching-parallel-agents           ~30      ~1.4k
+  executing-plans                       ~40      ~4.3k
+  finishing-a-development-branch        ~30      ~1.8k
+  brainstorming                         ~50      ~3.5k
+  diagnosing-superpowers                ~80      ~1.5k
+  writing-plans                         ~20      ~2.4k
+  requesting-code-review                ~30       ~670
+  receiving-code-review                 ~50      ~1.4k
+  writing-skills                        ~30      ~3.9k
+  verification-before-completion        ~50       ~790
+  subagent-driven-development           ~30      ~4.6k
+
+  On-invoke cost is paid each time a skill or agent fires.
+  Token counts are estimates and may differ from actual usage.
+
+# exit_code: 0
+# finished_utc: 2026-12-02T07:20:45Z

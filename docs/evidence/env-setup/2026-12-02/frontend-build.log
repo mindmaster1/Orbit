@@ -1,0 +1,75 @@
+# command: bash -lc cd "$0/apps/miniapp" && pnpm build:weapp /Users/whoami/Desktop/orbit
+# cwd: /Users/whoami/Desktop/orbit
+# started_utc: 2026-12-02T07:20:45Z
+
+$ taro build --type weapp
+👽 Taro v4.3.3
+
+Tips:
+1. 建议开启持久化缓存功能，能有效提升二次编译速度，详情请参考: https://docs.taro.zone/docs/config-detail#cache。
+
+
+
+● Webpack █████████████████████████  (0%)  
+ 
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+● Webpack █████████████████████████ building (10%) 0/6 entries 6/6 dependencie
+s 0/6 modules 1 active 
+ babel-loader › src/app.ts
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+● Webpack █████████████████████████ building (19%) 1/6 entries 6/6 dependencie
+s 1/6 modules 5 active 
+ ...9cf4834da4/node_modules/@tarojs/webpack5-runner/dist/template/custom-wrapp
+er.js
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+● Webpack █████████████████████████ building (28%) 2/6 entries 18/24 dependenc
+ies 2/17 modules 15 active 
+ ...m/@tarojs+react@4.3.3_react@18.3.1/node_modules/@tarojs/react/dist/react.e
+sm.js
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+● Webpack █████████████████████████ building (28%) 2/6 entries 36/75 dependenc
+ies 5/28 modules 18 active 
+ ...de_modules/.pnpm/@tarojs+runtime@4.3.3/node_modules/@tarojs/runtime/dist/e
+nv.js
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+● Webpack █████████████████████████ building (28%) 2/6 entries 163/206 depende
+ncies 22/65 modules 38 active 
+ ...es/.pnpm/@tarojs+runtime@4.3.3/node_modules/@tarojs/runtime/dist/utils/cac
+he.js
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+● Webpack █████████████████████████ building (28%) 2/6 entries 227/243 depende
+ncies 33/82 modules 49 active 
+ ...arojs+runtime@4.3.3_@tarojs+shared@4.3.3/node_modules/@tarojs/api/dist/ind
+ex.js
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+● Webpack █████████████████████████ building (28%) 2/6 entries 252/259 depende
+ncies 44/94 modules 50 active 
+ ...ules/.pnpm/@tarojs+shared@4.3.3/node_modules/@tarojs/shared/dist/native-ap
+is.js
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+● Webpack █████████████████████████ sealing (86%)  
+ record chunks
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+● Webpack █████████████████████████ sealing (92%) asset processing 
+ CssMinimizerPlugin
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+● Webpack █████████████████████████ sealing (92%) asset processing 
+ RealContentHashPlugin
+
+[2K[1A[2K[1A[2K[1A[2K[1A[2K[G
+✔ Webpack
+  Compiled successfully in 1.27s
+
+
+# exit_code: 0
+# finished_utc: 2026-12-02T07:20:48Z

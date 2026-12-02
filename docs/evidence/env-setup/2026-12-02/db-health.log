@@ -1,0 +1,12 @@
+# command: bash /Users/whoami/Desktop/orbit/scripts/db/status.sh
+# cwd: /Users/whoami/Desktop/orbit
+# started_utc: 2026-12-02T07:20:45Z
+
+mysqld is alive
+version
+8.4.13
+Database (orbit)
+orbit
+
+# exit_code: 0
+# finished_utc: 2026-12-02T07:20:45Z

@@ -1,0 +1,32 @@
+# command: bash /Users/whoami/Desktop/orbit/scripts/check-backend-health.sh
+# cwd: /Users/whoami/Desktop/orbit
+# started_utc: 2026-12-02T07:20:53Z
+
+port=18080 pid=22076
+--- health response ---
+{"groups":["liveness","readiness"],"status":"UP"}
+--- app log tail ---
+	Database JDBC URL [jdbc:mysql://127.0.0.1:3306/orbit?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=Asia/Shanghai&characterEncoding=utf8]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.4.13
+	Default catalog/schema: orbit/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-02T15:20:55.836+08:00  INFO 22076 --- [orbit-server] [           main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-02T15:20:55.848+08:00  INFO 22076 --- [orbit-server] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-02T15:20:56.089+08:00  INFO 22076 --- [orbit-server] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-12-02T15:20:56.116+08:00  INFO 22076 --- [orbit-server] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 18080 (http) with context path '/'
+2026-12-02T15:20:56.123+08:00  INFO 22076 --- [orbit-server] [           main] o.s.s.config.TaskSchedulerRouter         : No TaskScheduler/ScheduledExecutorService bean found for scheduled processing
+2026-12-02T15:20:56.125+08:00  INFO 22076 --- [orbit-server] [           main] com.orbit.OrbitServerApplication         : Started OrbitServerApplication in 1.986 seconds (process running for 2.145)
+2026-12-02T15:20:57.066+08:00  INFO 22076 --- [orbit-server] [io-18080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-02T15:20:57.066+08:00  INFO 22076 --- [orbit-server] [io-18080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-02T15:20:57.067+08:00  INFO 22076 --- [orbit-server] [io-18080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+health check passed
+
+# exit_code: 0
+# finished_utc: 2026-12-02T07:20:57Z

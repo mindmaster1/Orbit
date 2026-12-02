@@ -1,0 +1,54 @@
+# command: bash -lc 
+  specify --version
+  echo "--- integration ---"
+  specify integration status 2>&1 || true
+  echo "--- claude skills ---"
+  find .claude/skills -maxdepth 2 -name SKILL.md | sort
+  echo "--- specify files ---"
+  find .specify -maxdepth 2 -type f | sort | head -40
+
+# cwd: /Users/whoami/Desktop/orbit
+# started_utc: 2026-12-02T07:20:43Z
+
+specify 1.4.6
+--- integration ---
+Integration status: OK
+Default integration: claude
+Installed integrations: claude
+Multi-install safe: yes
+Shared templates target alignment: claude
+Modified managed files: 0
+Missing managed files: 0
+Invalid manifest paths: 0
+Unchecked manifests: 0
+--- claude skills ---
+.claude/skills/orbit-delivery/SKILL.md
+.claude/skills/orbit-evidence/SKILL.md
+.claude/skills/orbit-spring-modulith/SKILL.md
+.claude/skills/orbit-wechat-miniapp/SKILL.md
+.claude/skills/speckit-analyze/SKILL.md
+.claude/skills/speckit-checklist/SKILL.md
+.claude/skills/speckit-clarify/SKILL.md
+.claude/skills/speckit-constitution/SKILL.md
+.claude/skills/speckit-converge/SKILL.md
+.claude/skills/speckit-implement/SKILL.md
+.claude/skills/speckit-plan/SKILL.md
+.claude/skills/speckit-specify/SKILL.md
+.claude/skills/speckit-tasks/SKILL.md
+--- specify files ---
+.specify/.gitignore
+.specify/init-options.json
+.specify/integration.json
+.specify/integrations/claude.manifest.json
+.specify/integrations/speckit.manifest.json
+.specify/memory/.constitution-template.json
+.specify/memory/constitution.md
+.specify/templates/checklist-template.md
+.specify/templates/constitution-template.md
+.specify/templates/plan-template.md
+.specify/templates/spec-template.md
+.specify/templates/tasks-template.md
+.specify/workflows/workflow-registry.json
+
+# exit_code: 0
+# finished_utc: 2026-12-02T07:20:43Z
