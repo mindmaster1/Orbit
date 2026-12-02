@@ -90,7 +90,9 @@ run backend-verify.log bash -lc 'cd "$0/apps/server" && ./mvnw -B verify' "$ROOT
 run backend-health.log bash "$ROOT/scripts/check-backend-health.sh"
 run yaml-validation.log bash -lc '
   cd "$0"
-  ruby -ryaml -e "YAML.load_file(\".github/workflows/ci.yml\"); puts \"ci.yml OK\""
+  for f in .github/workflows/*.yml; do
+    ruby -ryaml -e "YAML.load_file(ARGV[0]); puts \"#{ARGV[0]} OK\"" "$f"
+  done
   ruby -ryaml -e "YAML.load_file(\"infra/docker-compose.yml\"); puts \"docker-compose.yml OK\""
   ruby -ryaml -e "YAML.load_file(\"apps/miniapp/pnpm-workspace.yaml\"); puts \"pnpm-workspace.yaml OK\""
 ' "$ROOT"

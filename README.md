@@ -113,11 +113,15 @@ orbit/
 ├── infra/
 │   └── docker-compose.yml                     # 可选 Docker MySQL 8.4（与本地原生 MySQL 二选一）
 ├── .github/
-│   ├── workflows/ci.yml                       # GitHub Actions (guard + backend + miniapp 三并行任务)
+│   ├── workflows/
+│   │   ├── guard.yml                          # 密钥扫描门禁（所有 push / PR 触发）
+│   │   ├── backend.yml                        # 后端 MySQL 8.4 + mvnw verify（master push / PR 触发）
+│   │   └── miniapp.yml                        # 小程序静态检查 + weapp 构建（master push / PR 触发）
 │   └── pull_request_template.md               # PR 规范追溯与证据清单模板
 ├── Makefile                                   # 统一研发与验证入口
 ├── CLAUDE.md                                  # AI 协作红线与项目速查规则
 ├── .env.example                               # 本地环境变量模板（绝不含真实密钥）
+├── LICENSE                                    # 开源许可协议
 └── CHANGELOG.md                               # 版本变更记录
 ```
 
@@ -183,10 +187,9 @@ make evidence FEATURE=<slug>          # 按 feature 生成证据日志到 docs/e
 
 ## 当前状态
 
-- **已完成**：工具链搭建、Spec Kit 与 Superpowers 集成、后端模块化单体骨架（6 模块 + Flyway V1–V3 + UTC 时区 + `orbit_test` 测试库隔离）、前端 Taro 骨架与静态检查门禁（`typecheck` / `eslint` / `stylelint` / `build:weapp`）、增强版密钥扫描脚本、本地 `make verify` 全绿。
+- **已完成**：工具链搭建、Spec Kit 与 Superpowers 集成、后端模块化单体骨架（6 模块 + Flyway V1–V3 + UTC 时区 + `orbit_test` 测试库隔离）、前端 Taro 骨架与静态检查门禁（`typecheck` / `eslint` / `stylelint` / `build:weapp`）、增强版密钥扫描脚本、GitHub 远端接入与三条独立 CI 流水线（`guard` / `backend` / `miniapp`）、本地 `make verify` 与 `make secret-scan` 全绿。
 - **待完成 / 阻塞**：
-  - GitHub 私有仓库创建、首次 commit 与推送：需先完成 `gh auth login` 与 git 用户身份配置。
-  - GitHub Actions CI 首次运行：待推送到远端仓库后触发。
+  - 将基础骨架分支（`feature_orbit_base`）通过 PR 合入默认主干 `master`，并留存三条 CI 流水线的首次绿灯运行记录。
   - 微信小程序真实 AppID：当前 `apps/miniapp/project.config.json` 使用 `touristappid` 占位。
   - 微信开发者工具渲染冒烟：需在本机 IDE 登录后开启 CLI 服务端口并验证页面渲染。
 
