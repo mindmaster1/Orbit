@@ -1,0 +1,48 @@
+# ===== secrets =====
+.claude/settings.local.json
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+project.private.config.json
+
+# ===== Java / Maven =====
+**/target/
+*.class
+*.jar
+!.mvn/wrapper/maven-wrapper.jar
+**/surefire-reports/
+**/failsafe-reports/
+**/jacoco.exec
+**/coverage/
+
+# ===== generated build output =====
+build/
+.local/
+
+# ===== Node / pnpm / Taro =====
+**/node_modules/
+**/.pnpm-store/
+**/.taro/
+**/.swc/
+apps/miniapp/dist/
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ===== OS / editors =====
+.DS_Store
+.idea/
+.vscode/
+*.iml
+*.swp
+*~
+
+# ===== logs =====
+*.log
+# evidence logs are part of the audit trail and must be committed
+!docs/evidence/**/*.log

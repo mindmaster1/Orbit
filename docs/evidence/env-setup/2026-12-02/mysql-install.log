@@ -1,0 +1,10 @@
+MySQL already installed at /Users/whoami/.local/opt/mysql-8.4.13.1
+Initializing MySQL data directory
+Starting MySQL on 127.0.0.1:3306
+MySQL is ready
+Creating database and development user
+mysqld is alive
+version
+8.4.13
+Database (orbit)
+orbit

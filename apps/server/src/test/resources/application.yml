@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: orbit-server
+  datasource:
+    url: ${TEST_DB_URL:jdbc:mysql://127.0.0.1:3306/orbit_test?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC&characterEncoding=utf8}
+    username: ${DB_USERNAME:orbit}
+    password: ${DB_PASSWORD:orbit_dev}
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        jdbc:
+          time_zone: UTC
+  flyway:
+    enabled: true
+    locations: classpath:db/migration

@@ -1,0 +1,15 @@
+# command: bash -lc 
+  cd "$0"
+  ruby -ryaml -e "YAML.load_file(\".github/workflows/ci.yml\"); puts \"ci.yml OK\""
+  ruby -ryaml -e "YAML.load_file(\"infra/docker-compose.yml\"); puts \"docker-compose.yml OK\""
+  ruby -ryaml -e "YAML.load_file(\"apps/miniapp/pnpm-workspace.yaml\"); puts \"pnpm-workspace.yaml OK\""
+ /Users/whoami/Desktop/orbit
+# cwd: /Users/whoami/Desktop/orbit
+# started_utc: 2026-12-02T07:20:57Z
+
+ci.yml OK
+docker-compose.yml OK
+pnpm-workspace.yaml OK
+
+# exit_code: 0
+# finished_utc: 2026-12-02T07:20:57Z

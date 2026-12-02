@@ -1,0 +1,26 @@
+# command: bash -lc 
+  echo "java:"; java -version 2>&1 | head -1
+  echo "maven:"; mvn -version 2>&1 | head -1
+  echo "node: $(node -v)"
+  echo "pnpm: $(pnpm -v)"
+  echo "gh: $(gh --version | head -1)"
+  echo "uv: $(uv --version)"
+  echo "specify: $(specify --version 2>/dev/null || echo missing)"
+  echo "mysql: $(mysql --version 2>/dev/null || echo missing)"
+
+# cwd: /Users/whoami/Desktop/orbit
+# started_utc: 2026-12-02T07:20:41Z
+
+java:
+openjdk version "21.0.13.1" 2026-11-17 LTS
+maven:
+Apache Maven 3.9.16 (2bdd9fddda4b155ebf8000e807eb73fd829a51d5)
+node: v22.23.5
+pnpm: 12.25.1
+gh: gh version 2.106.0 (2026-11-25)
+uv: uv 0.13.12 (093e301bd 2026-12-01 aarch64-apple-darwin)
+specify: specify 1.4.6
+mysql: mysql  Ver 8.4.13 for macos15 on arm64 (MySQL Community Server - GPL)
+
+# exit_code: 0
+# finished_utc: 2026-12-02T07:20:43Z

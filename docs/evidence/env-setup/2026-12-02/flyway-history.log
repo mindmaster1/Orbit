@@ -1,0 +1,17 @@
+# command: bash -lc 
+  "$HOME/.local/opt/mysql/bin/mysql" \
+    --protocol=socket \
+    --socket="$HOME/.local/var/mysql-orbit/mysql.sock" \
+    -uroot orbit \
+    -e "SELECT installed_rank, version, description, success FROM flyway_schema_history ORDER BY installed_rank;"
+
+# cwd: /Users/whoami/Desktop/orbit
+# started_utc: 2026-12-02T07:20:45Z
+
+installed_rank	version	description	success
+1	1	bootstrap	1
+2	2	modulith event publication	1
+3	3	modulith uuid binary	1
+
+# exit_code: 0
+# finished_utc: 2026-12-02T07:20:45Z

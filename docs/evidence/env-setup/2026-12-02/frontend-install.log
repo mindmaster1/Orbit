@@ -1,0 +1,12 @@
+# command: bash -lc cd "$0/apps/miniapp" && pnpm install --frozen-lockfile /Users/whoami/Desktop/orbit
+# cwd: /Users/whoami/Desktop/orbit
+# started_utc: 2026-12-02T07:20:45Z
+
+
+✓ Lockfile passes supply-chain policies
+· Lockfile is up to date, resolution step is skipped
+
+Done in 42ms using pnpm v12.25.1
+
+# exit_code: 0
+# finished_utc: 2026-12-02T07:20:45Z

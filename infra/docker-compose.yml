@@ -1,0 +1,28 @@
+name: orbit
+
+# Optional parity path for machines with Docker. The local development default is
+# the user-level native MySQL in scripts/db/. Do not run both on port 3306.
+services:
+  mysql:
+    image: mysql:8.4
+    container_name: orbit-mysql
+    environment:
+      MYSQL_DATABASE: orbit
+      MYSQL_USER: orbit
+      MYSQL_PASSWORD: orbit_dev
+      MYSQL_ROOT_PASSWORD: root_dev
+    ports:
+      - "3306:3306"
+    command:
+      - --character-set-server=utf8mb4
+      - --collation-server=utf8mb4_0900_ai_ci
+    volumes:
+      - orbit-mysql-data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h 127.0.0.1 -uorbit -porbit_dev --silent"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+volumes:
+  orbit-mysql-data:
