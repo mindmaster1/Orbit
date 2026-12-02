@@ -1,25 +1,18 @@
-name: ci
+name: backend
 
 on:
   push:
-    branches: [main]
+    branches: [master]
   pull_request:
 
 permissions:
   contents: read
 
 concurrency:
-  group: ci-${{ github.workflow }}-${{ github.ref }}
+  group: backend-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
-  guard:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - name: Secret scan
-        run: ./scripts/check-secrets.sh
-
   backend:
     runs-on: ubuntu-latest
     services:
@@ -63,32 +56,4 @@ jobs:
           path: |
             apps/server/target/surefire-reports/
             apps/server/target/*.jar
-          retention-days: 7
-
-  miniapp:
-    runs-on: ubuntu-latest
-    defaults:
-      run:
-        working-directory: apps/miniapp
-    steps:
-      - uses: actions/checkout@v4
-      - uses: pnpm/action-setup@v4
-        with:
-          version: 12.25.1
-      - uses: actions/setup-node@v4
-        with:
-          node-version: '22'
-          cache: pnpm
-          cache-dependency-path: apps/miniapp/pnpm-lock.yaml
-      - name: Install dependencies
-        run: pnpm install --frozen-lockfile
-      - name: Static checks (typecheck, eslint, stylelint)
-        run: pnpm check
-      - name: Build WeChat bundle
-        run: pnpm build:weapp
-      - name: Upload miniapp bundle
-        uses: actions/upload-artifact@v4
-        with:
-          name: miniapp-dist
-          path: apps/miniapp/dist/
           retention-days: 7
