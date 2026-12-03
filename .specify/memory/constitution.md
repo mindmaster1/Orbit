@@ -80,6 +80,17 @@ keep review and rollback tractable for a solo architect.
 - Mini-program content that will later be AI-generated must be reviewed for platform
   content-safety and filing requirements before release.
 
+### Code Maintainability & Comments
+
+- All code written or output across the project (backend, miniapp, scripts, and
+  configuration where supported) MUST include clear comments on relevant
+  classes/methods and necessary lines (complex logic, business rules, boundary
+  conditions, and extension points) to ensure long-term maintainability and
+  extensibility.
+- Non-code explanatory text—including code comments, documentation, and design
+  notes—SHOULD be written in Chinese by default (while keeping standard code
+  identifiers and technical terms as-is).
+
 ### Evidence Contract
 
 Each feature has a directory under `docs/evidence/<feature>/<date>/` containing a
@@ -115,4 +126,4 @@ hand-written. Failed or skipped checks are recorded explicitly.
 - Amendments are proposed as a PR, reviewed by the architect, and recorded with a
   new version and date below.
 
-**Version**: 1.0.0 | **Ratified**: 2026-12-02 | **Last Amended**: 2026-12-02
+**Version**: 1.1.0 | **Ratified**: 2026-12-02 | **Last Amended**: 2026-12-03

@@ -46,6 +46,11 @@ If these conflict, stop and report the conflict instead of choosing silently.
 7. **WeChat personal subject.** Do not design around phone-number quick login,
    enterprise payment, or long-term subscription messages. AppID is configuration;
    AppSecret is server-only.
+8. **Code comments & Chinese prose.** When writing or outputting code across the
+   project, add clear comments on relevant classes/methods and necessary lines
+   (key business logic, boundary conditions, non-obvious decisions) to support
+   future maintenance and extension. Prefer Chinese for comments and non-code
+   explanatory text (keeping code identifiers and technical terms intact).
 
 ## Commands
 
