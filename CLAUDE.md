@@ -99,5 +99,5 @@ A PR without an evidence manifest is not ready for review.
   `orbit_test` (test); scripts in `scripts/db/`.
 - GitHub remote `origin` (`mindmaster1/Orbit`) is connected with default branch
   `master`; CI is split into `guard.yml`, `backend.yml`, and `miniapp.yml`.
-- Miniapp AppID is `touristappid` until the user replaces it; WeChat DevTools
-  rendering smoke is pending IDE login and CLI service port enablement.
+- Miniapp AppID is `wx64f26c01d554b32c`; WeChat DevTools rendering smoke is
+  pending IDE login and CLI service port enablement.

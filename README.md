@@ -54,7 +54,7 @@ flowchart LR
 | **模块边界** | 跨模块仅允许通过公开 `api/` 类型或 Spring Modulith 应用事件通信，禁止引用其他模块的 `internal/` 包；由 `ModularityTests` 在每次构建中强制校验 |
 | **数据库与迁移** | MySQL 8.4 LTS；本地开发库 `orbit` 与测试库 `orbit_test` 隔离；Flyway 仅允许前向迁移（`V1–V3` 为基础与 Modulith 事件表，业务表从 `V4` 开始） |
 | **时区与时间** | 数据库连接与持久化统一使用 **UTC**（`serverTimezone=UTC` + `hibernate.jdbc.time_zone=UTC`）；日程与打卡的日期语义在业务层显式使用 `Asia/Shanghai` |
-| **微信个人主体** | 不依赖手机号快捷登录、企业支付或长期订阅消息；AppID 为配置项（当前占位 `touristappid`），AppSecret 仅存后端环境变量，严禁入库或暴露到小程序端 |
+| **微信个人主体** | 不依赖手机号快捷登录、企业支付或长期订阅消息；AppID 为配置项（当前 `wx64f26c01d554b32c`），AppSecret 仅存后端环境变量，严禁入库或暴露到小程序端 |
 
 ---
 
@@ -190,7 +190,6 @@ make evidence FEATURE=<slug>          # 按 feature 生成证据日志到 docs/e
 - **已完成**：工具链搭建、Spec Kit 与 Superpowers 集成、后端模块化单体骨架（6 模块 + Flyway V1–V3 + UTC 时区 + `orbit_test` 测试库隔离）、前端 Taro 骨架与静态检查门禁（`typecheck` / `eslint` / `stylelint` / `build:weapp`）、增强版密钥扫描脚本、GitHub 远端接入与三条独立 CI 流水线（`guard` / `backend` / `miniapp`）、本地 `make verify` 与 `make secret-scan` 全绿。
 - **待完成 / 阻塞**：
   - 将基础骨架分支（`feature_orbit_base`）通过 PR 合入默认主干 `master`，并留存三条 CI 流水线的首次绿灯运行记录。
-  - 微信小程序真实 AppID：当前 `apps/miniapp/project.config.json` 使用 `touristappid` 占位。
   - 微信开发者工具渲染冒烟：需在本机 IDE 登录后开启 CLI 服务端口并验证页面渲染。
 
 ---
