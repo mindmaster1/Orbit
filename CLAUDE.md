@@ -46,6 +46,11 @@ If these conflict, stop and report the conflict instead of choosing silently.
 7. **WeChat personal subject.** Do not design around phone-number quick login,
    enterprise payment, or long-term subscription messages. AppID is configuration;
    AppSecret is server-only.
+8. **Code comments & Chinese prose.** When writing or outputting code across the
+   project, add clear comments on relevant classes/methods and necessary lines
+   (key business logic, boundary conditions, non-obvious decisions) to support
+   future maintenance and extension. Prefer Chinese for comments and non-code
+   explanatory text (keeping code identifiers and technical terms intact).
 
 ## Commands
 
@@ -99,5 +104,5 @@ A PR without an evidence manifest is not ready for review.
   `orbit_test` (test); scripts in `scripts/db/`.
 - GitHub remote `origin` (`mindmaster1/Orbit`) is connected with default branch
   `master`; CI is split into `guard.yml`, `backend.yml`, and `miniapp.yml`.
-- Miniapp AppID is `touristappid` until the user replaces it; WeChat DevTools
-  rendering smoke is pending IDE login and CLI service port enablement.
+- Miniapp AppID is `wx64f26c01d554b32c`; WeChat DevTools rendering smoke is
+  pending IDE login and CLI service port enablement.

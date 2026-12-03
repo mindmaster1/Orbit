@@ -22,6 +22,5 @@ All notable changes to Orbit are documented here. Format follows
 
 - GitHub private repository and first push require `gh auth login` and a git
   commit identity.
-- Miniapp AppID is `touristappid` until replaced by the personal AppID.
 - WeChat DevTools render smoke test requires an interactive IDE login.
 - CI has not run yet because no remote repository exists.

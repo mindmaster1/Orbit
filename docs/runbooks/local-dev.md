@@ -50,7 +50,7 @@ make devtools
 ```
 
 - `project.config.json` has `miniprogramRoot: "./dist"`.
-- Current AppID is `touristappid`; replace it with the personal AppID for preview.
+- AppID is `wx64f26c01d554b32c` (personal mini program).
 - Local API calls to `http://127.0.0.1` need DevTools domain-check bypass. Do not
   treat that as production configuration.
 
@@ -89,7 +89,8 @@ has `allowBuilds`; add newly reported native packages there, not to `package.jso
 
 - Confirm `pnpm build:weapp` produced `dist/app.json`.
 - In DevTools: Details → Local Settings → disable legal-domain checking for local dev.
-- Use the real AppID for preview; `touristappid` is for local rendering only.
+- Preview and real-device debugging use AppID `wx64f26c01d554b32c`; the DevTools
+  account must be a developer of this mini program.
 
 ## CI parity
 
